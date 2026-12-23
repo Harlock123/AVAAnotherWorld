@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVA Another World's icon: a lone figure running along a cliff edge under an alien sky with two moons, all
+       flat-shaded polygons like the game. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run
+       make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px
+       and under. -->
+  <defs>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <!-- sky in flat bands, dusk orange at the horizon -->
+    <rect x="0" y="0" width="256" height="256" fill="#1d1640"/>
+    <rect x="0" y="92" width="256" height="60" fill="#3a2466"/>
+    <rect x="0" y="140" width="256" height="40" fill="#7a3a6e"/>
+    <rect x="0" y="172" width="256" height="40" fill="#d0684a"/>
+    <!-- two moons: a big pale one and a small one -->
+    <circle cx="170" cy="70" r="36" fill="#e8e0c8"/>
+    <path d="M170 34 A36 36 0 0 1 170 106 A26 36 0 0 0 170 34 Z" fill="#b8ae98"/>
+    <circle cx="96" cy="50" r="12" fill="#c8d8e8"/>
+    <!-- far mesas -->
+    <path d="M0 196 L22 168 L52 170 L66 186 L104 182 L118 160 L150 164 L170 190 L256 186 L256 256 L0 256 Z" fill="#3a1e3e"/>
+    <!-- the cliff in the foreground, lit edge on top -->
+    <path d="M0 210 L120 200 L140 214 L150 256 L0 256 Z" fill="#120c1a"/>
+    <path d="M0 210 L120 200 L132 209 L0 218 Z" fill="#5a3a5a"/>
+    <!-- the runner: a stick-polygon silhouette mid-stride at the cliff's edge -->
+    <g fill="#0a0710">
+      <circle cx="98" cy="150" r="9"/>
+      <path d="M92 160 L106 160 L110 186 L96 188 Z"/>
+      <path d="M97 184 L108 186 L122 202 L114 206 Z"/>
+      <path d="M98 184 L106 188 L88 200 L82 196 Z"/>
+      <path d="M104 162 L110 166 L124 176 L120 181 Z"/>
+      <path d="M94 162 L99 168 L84 180 L80 175 Z"/>
+    </g>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#e8a060" stroke-opacity="0.55" stroke-width="5"/>
+</svg>
